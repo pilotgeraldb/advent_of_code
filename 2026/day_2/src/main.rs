@@ -31,13 +31,6 @@ fn get_letters() -> HashMap<char, i32> {
     return HashMap::from([('r', 1), ('o', 2), ('y', 3), ('g', 4), ('b', 5), ('v', 6)]);
 }
 
-//rybryb
-//rrbbyy
-
-// r: 1
-// b: 2
-// y: 2
-
 fn next_furthest_char(c: char, counts: &HashMap<char, i32>) -> char {
     let letters = get_letters();
     let mut max: i32 = 0;
@@ -135,5 +128,3 @@ mod tests {
         assert_eq!(actual, 'r');
     }
 }
-
-// 5865 too low
